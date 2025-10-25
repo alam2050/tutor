@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comming Soon</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      main {
+        margin-bottom: 100px;
+      }
+
+      .coming-text {
+        text-align: center;
+        margin-top: 150px;
+        max-width: 400px;
+        margin: 150px auto;
+      }
+
+      .coming-text h1 {
+        font-size: 2rem;
+        color: #111827;
+        margin-bottom: 10px;
+      }
+
+      .coming-text p {
+        font-size: 1.1rem;
+        color: #6b7280;
+        font-weight: 500;
+      }
+
+      /* Optional glow animation on hover */
+      .profile:hover {
+        box-shadow: 0 0 30px rgba(34, 197, 94, 0.6);
+        transition: box-shadow 0.3s ease;
+      }
+
+      .banner-container {
+        background-color: #1dad35;
+      }
+
+      .container {
+        max-width: 1440px;
+        padding: 0 10px;
+        margin: 0 auto;
+      }
+
+      /* --- Banner Section --- */
+      .banner {
+        display: flex;
+        justify-content: space-between;
+
+        gap: 20px;
+
+        color: white;
+        padding: 60px 80px;
+        border-radius: 4px;
+      }
+
+      .banner-content {
+        max-width: 50%;
+        margin-bottom: 120px;
+      }
+
+      .banner-content h1 {
+        font-size: 2.5rem;
+        line-height: 1.4;
+        font-weight: 400;
+        margin-bottom: 20px;
+      }
+
+      .banner-content p {
+        font-size: 1.1rem;
+        line-height: 1.6;
+        color: #f1f1f1;
+      }
+
+      .banner-content .highlight {
+        font-weight: bold;
+        color: #ffffff;
+      }
+
+      /* --- Logo Section --- */
+      .banner-logo {
+        text-align: center;
+      }
+
+      .logo-circle {
+        width: 520px;
+
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto 10px;
+        overflow: hidden;
+      }
+
+      .logo-circle img {
+        width: 100%;
+        height: auto;
+      }
+
+      .logo-text h2 {
+        color: white;
+        font-size: 1.2rem;
+        font-weight: 600;
+      }
+
+      .logo-text .italic {
+        font-style: italic;
+        color: #b6f2c2;
+      }
+
+      .logo-text p {
+        font-size: 0.8rem;
+        color: #d8ffd8;
+      }
+
+      .profile {
+        position: absolute;
+        width: 220px;
+        height: 220px;
+        border-radius: 50%;
+        padding: 20px;
+        bottom: -100px;
+        left: 180px;
+        background-color: white;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25); /* subtle depth shadow */
+      }
+
+      .profile img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        border-radius: 50%;
+      }
+      .p-mobile {
+        display: none;
+      }
+
+      /* --- Responsive --- */
+      @media (max-width: 768px) {
+        .banner {
+          flex-direction: column;
+          text-align: center;
+          padding: 40px 20px;
+        }
+
+        .banner-content {
+          max-width: 100%;
+          margin-bottom: 60px;
+        }
+        .logo-circle {
+          width: 100%;
+        }
+        .banner-content h1 {
+          font-size: 1.5rem;
+        }
+        .banner-content p {
+          font-size: 0.9rem;
+        }
+
+        .profile {
+          position: static;
+          margin: 0 auto;
+          display: none;
+          width: 170px;
+          height: 170px;
+        }
+
+        .p-mobile {
+          display: block;
+          margin-top: -80px;
+        }
+        .banner-logo {
+          display: none;
+        }
+
+        .coming-text {
+          margin-top: 50px;
+        }
+      }
+      @media (min-width: 768px) and (max-width: 992px) {
+        .logo-circle {
+          width: 250px;
+        }
+        .banner-content {
+          max-width: 60%;
+        }
+        .banner-content h1 {
+          font-size: 2rem;
+        }
+        .banner-content p {
+          font-size: 1rem;
+        }
+        .profile {
+          position: static;
+          margin: 0 auto;
+          display: none;
+          width: 200px;
+          height: 200px;
+        }
+        .coming-text {
+          text-align: center;
+          margin-top: 50px;
+        }
+
+        .p-mobile {
+          display: block;
+          margin-top: -100px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="banner-container">
+        <div class="container" style="position: relative">
+          <div class="banner">
+            <div class="banner-content">
+              <h1>Teach Qur’an. Inspire Hearts.<br />Build the Future.</h1>
+              <p>
+                Join our <span class="highlight">online initiative</span> to
+                guide children and youth with Qur'an, Salah, and Islamic values
+                — and earn both reward and impact.
+              </p>
+            </div>
+
+            <div class="banner-logo">
+              <div class="logo-circle">
+                <img src="./book-icon.png" alt="Learn eSpace Logo" />
+              </div>
+              <div class="logo-text">
+                <h2>LEARN <span class="italic">e</span> SPACE</h2>
+                <p>Canada’s Premier Online Academy</p>
+              </div>
+            </div>
+          </div>
+          <div class="profile">
+            <img src="./book-icon.png" alt="profile-info" />
+          </div>
+        </div>
+      </div>
+      <div class="profile p-mobile">
+        <img src="./book-icon.png" alt="profile-info" />
+      </div>
+    </header>
+
+    <main>
+      <div class="coming-text">
+        <h1>Something Great is Coming Soon 🚀</h1>
+        <p>Stay tuned — we’re building something amazing for you.</p>
+      </div>
+    </main>
+  </body>
+</html>
